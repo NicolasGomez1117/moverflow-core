@@ -1,0 +1,16 @@
+{
+  "name": "@moverflow/mover-mobile",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "expo start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@moverflow/api": "workspace:*",
+    "@moverflow/core": "workspace:*",
+    "@moverflow/ui": "workspace:*"
+  }
+}

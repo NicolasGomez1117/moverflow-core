@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <g fill="#0047AB">
+    <!-- U letter -->
+    <path d="M30,30 L50,30 L50,100 C50,110 45,120 35,120 L30,120 L30,30 Z" />
+    <path d="M170,30 L150,30 L150,100 C150,110 155,120 165,120 L170,120 L170,30 Z" />
+    <path d="M35,120 L165,120 L165,140 L35,140 L35,120 Z" />
+    
+    <!-- Oval with text -->
+    <ellipse cx="100" cy="85" rx="70" ry="25" stroke="#0047AB" stroke-width="3" fill="white" />
+    <text x="100" y="90" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#0047AB">utrucking</text>
+  </g>
+</svg>
